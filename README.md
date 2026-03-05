@@ -23,6 +23,7 @@
 **Запуск:**
 
 ```bash
+export HF_TOKEN=hf_xxx
 python LLM_Transformers_Test.py
 ```
 
@@ -133,6 +134,7 @@ python vLLM_Test.py
 **Запуск:**
 
 ```bash
+export HF_TOKEN=hf_xxx
 python Embeddings_Test.py
 ```
 
